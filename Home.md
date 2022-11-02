@@ -19,4 +19,6 @@ const firebaseConfig = {
   appId: "appId"
 };
 ```
-11. Replace the firebaseConfing in this repository with yours in the firebase.js file, located under [**/src/firebase.js**](https://github.com/PuckyEU/MyFavMovies/blob/master/src/firebase.js)
+11. Replace the firebaseConfing in this repository with yours in the firebase.js file, located under [**/src/firebase.js**](https://github.com/PuckyEU/MyFavMovies/blob/master/src/firebase.js).
+
+> :warning: Make sure that you leave **everything else untouched** including the **"export"** before the **firebaseConfing** const!

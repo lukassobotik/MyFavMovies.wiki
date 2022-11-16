@@ -1,4 +1,5 @@
-## How to self-host the Firebase server
+# How to clone this repository
+### Step 1: Create a Firestore Database
 1. Go to the [Firebase Console](https://console.firebase.google.com/)
 2. Create a new project
 3. Go to the Firestore Database tab under "Build"
@@ -8,7 +9,7 @@
 7. After that, go to the "Project Overview"
 8. Click on "Web"
 9. Select a name for your project
-10. Copy the firebaseConfig constant. For example:
+10. Firebase will show you your keys for the database, copy the firebase config constant:
 ```javascript
 const firebaseConfig = {
   apiKey: "key",
@@ -19,6 +20,36 @@ const firebaseConfig = {
   appId: "appId"
 };
 ```
-11. Replace the firebaseConfing in this repository with yours in the firebase.js file, located under [**/src/firebase.js**](https://github.com/PuckyEU/MyFavMovies/blob/master/src/firebase.js).
+### Step 2: Create Environment variables with your keys
+1. Clone this repository
+2. In the root of this repository create a new file named `.env`
+3. In the file add these keywords: 
+```env
+REACT_APP_API_KEY=''
+REACT_APP_AUTH_DOMAIN=''
+REACT_APP_PROJECT_ID=''
+REACT_APP_STORAGE_BUCKET=''
+REACT_APP_MESSAGING_SENDER_ID=''
+REACT_APP_APP_ID=''
+REACT_APP_MEASUREMENT_ID=''
+REACT_APP_TMDB_API_KEY=''
+```
 
-> :warning: Make sure that you leave **everything else untouched** including the **"export"** before the **firebaseConfing** const!
+
+`REACT_APP_API_KEY`: Add your firestore database API key in between the apostrophes
+
+`REACT_APP_AUTH_DOMAIN`: Add your firestore auth domain in between the apostrophes
+
+`REACT_APP_PROJECT_ID`: Add your firebase project id in between the apostrophes
+
+`REACT_APP_STORAGE_BUCKET`: Add your firestore storage bucket in between the apostrophes
+
+`REACT_APP_MESSAGING_SENDER_ID`: Add your firestore messaging sender id in between the apostrophes
+
+`REACT_APP_APP_ID`: Add your firestore app id in between the apostrophes
+
+`REACT_APP_MEASUREMENT_ID`: Add your firestore measurement id in between the apostrophes
+
+You can find all of the above in the firebase config you copied when creating the firestore database
+
+`REACT_APP_TMDB_API_KEY`: Add your TMDb API key in between the apostrophes

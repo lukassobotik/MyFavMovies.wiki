@@ -20,10 +20,21 @@ const firebaseConfig = {
   appId: "appId"
 };
 ```
-### Step 2: Create Environment variables with your keys
+
+### Step 2: Create a TMDb API key
+1. Create an account on the [Official TMDb website](https://www.themoviedb.org/signup)
+2. Confirm your email address
+3. Once you are logged in, go to the [Create an API Key Tab](https://www.themoviedb.org/settings/api/request) found in your settings
+4. Choose what API you want to register
+5. I sincerely suggest you read the Terms of Use
+6. Accept the Terms of Use
+7. Fill out the form (just remember that you shall not conceal your identity, as you have accepted in the Terms of Use)
+8. Copy the API Key (v3 auth)
+
+### Step 3: Create Environment variables with your keys
 1. Clone this repository
-2. In the root of this repository create a new file named `.env`
-3. In the file add these keywords: 
+2. In the root of this repository, create a new file named `.env`
+3. In the file, add these keywords: 
 ```env
 REACT_APP_API_KEY=''
 REACT_APP_AUTH_DOMAIN=''
@@ -40,16 +51,16 @@ REACT_APP_TMDB_API_KEY=''
 
 `REACT_APP_AUTH_DOMAIN`: Add your firestore auth domain in between the apostrophes
 
-`REACT_APP_PROJECT_ID`: Add your firebase project id in between the apostrophes
+`REACT_APP_PROJECT_ID`: Add your firebase project ID in between the apostrophes
 
 `REACT_APP_STORAGE_BUCKET`: Add your firestore storage bucket in between the apostrophes
 
-`REACT_APP_MESSAGING_SENDER_ID`: Add your firestore messaging sender id in between the apostrophes
+`REACT_APP_MESSAGING_SENDER_ID`: Add your firestore messaging sender ID in between the apostrophes
 
-`REACT_APP_APP_ID`: Add your firestore app id in between the apostrophes
+`REACT_APP_APP_ID`: Add your firestore app ID in between the apostrophes
 
-`REACT_APP_MEASUREMENT_ID`: Add your firestore measurement id in between the apostrophes
+`REACT_APP_MEASUREMENT_ID`: Add your firestore measurement ID in between the apostrophes
 
 You can find all of the above in the firebase config you copied when creating the firestore database
 
-`REACT_APP_TMDB_API_KEY`: Add your TMDb API key in between the apostrophes
+`REACT_APP_TMDB_API_KEY`: Add your TMDb API key (v3 auth) in between the apostrophes

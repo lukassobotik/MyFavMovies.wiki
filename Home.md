@@ -1,4 +1,9 @@
 # How to clone this repository
+### Prerequisites
+* NodeJS & npm - [Download & Install NodeJS & npm](https://nodejs.org/en/download/)
+* Git - [Download & Install Git](https://git-scm.com/downloads). OSX and Linux machines typically have this already installed.
+Once you clone this repository, run npm install to download all the required plugins
+
 ### Step 1: Create a Firestore Database
 1. Go to the [Firebase Console](https://console.firebase.google.com/)
 2. Create a new project

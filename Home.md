@@ -1,3 +1,4 @@
+# [How to add a profile picture](https://github.com/PuckyEU/MyFavMovies/wiki/How-to-add-a-profile-picture)
 # How to clone this repository
 ### Prerequisites
 * NodeJS & npm - [Download & Install NodeJS & npm](https://nodejs.org/en/download/)

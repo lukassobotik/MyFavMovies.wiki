@@ -43,6 +43,7 @@ const firebaseConfig = {
 2. In the root of this repository, create a new file named `.env`
 3. In the file, add these keywords: 
 ```env
+REACT_APP_VERSION=$npm_package_version
 REACT_APP_API_KEY=''
 REACT_APP_AUTH_DOMAIN=''
 REACT_APP_PROJECT_ID=''
@@ -53,6 +54,7 @@ REACT_APP_MEASUREMENT_ID=''
 REACT_APP_TMDB_API_KEY=''
 ```
 
+`REACT_APP_VERSION`: Do not modify.
 
 `REACT_APP_API_KEY`: Add your firestore database API key in between the apostrophes
 

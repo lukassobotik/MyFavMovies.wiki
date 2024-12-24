@@ -1,1 +1,1 @@
-### [**MyFavMovies**](https://puckyeu.github.io/MyFavMovies/)
+### [**MyFavMovies**](https://myfavmovies.lukassobotik.dev/)
